@@ -13,6 +13,10 @@ This app is one of several App Templates included in Foundry that you can use to
 
 Charlotte Toolkit brings AI-powered security analysis directly into your CrowdStrike Falcon incidents. Instead of switching between tools or copying data, Charlotte provides expert-level security analysis right where you're working.
 
+The extension opens in the details panel of a detection, incident, or Next-Gen SIEM event. Ask a question, pick a model, and confirm the Charlotte AI credit use before you run the analysis:
+
+[![The Charlotte Toolkit extension in a detection's side panel, with a prompt, the Claude Latest model, and the Charlotte AI credits checkbox](app_docs/charlotte-toolkit-extension.png)](app_docs/charlotte-toolkit-extension.png)
+
 ## Prerequisites
 
 * The Foundry CLI (instructions below).

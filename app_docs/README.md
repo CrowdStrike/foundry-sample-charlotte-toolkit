@@ -46,6 +46,8 @@ Think of Charlotte as your 24/7 security analyst - always available to help you 
 ### Step 1: Open an Incident
 Navigate to any security incident in your CrowdStrike console. Charlotte Toolkit will appear in the incident details panel.
 
+![The Charlotte Toolkit extension in a detection's side panel, with a prompt, the Claude Latest model, and the Charlotte AI credits checkbox](charlotte-toolkit-extension.png)
+
 ### Step 2: Context Detection
 Charlotte automatically identifies security indicators in your incident:
 - **Domains** - Website addresses, email domains, C2 infrastructure
