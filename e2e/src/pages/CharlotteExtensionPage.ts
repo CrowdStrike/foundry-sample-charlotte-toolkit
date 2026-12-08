@@ -32,8 +32,11 @@ export class CharlotteExtensionPage extends SocketNavigationPage {
       const iframe: FrameLocator = await this.expandExtensionInSocket('Charlotte Toolkit');
 
       await iframe.getByRole('textbox', { name: 'Prompt' }).fill(prompt);
-      await iframe.getByRole('checkbox', { name: /Charlotte AI credits/ }).check();
-      await iframe.getByRole('button', { name: 'Analyze with Charlotte' }).click();
+      // Shoelace draws its own box over the native checkbox, so click the label to tick it
+      await iframe.getByText('I understand this will use Charlotte AI credits').click();
+      const analyzeButton = iframe.getByRole('button', { name: 'Analyze with Charlotte' });
+      await expect(analyzeButton).toBeEnabled();
+      await analyzeButton.click();
 
       // A structured answer starts with an Executive Summary. An answer that isn't JSON is shown as markdown
       // under a format notice. Either one means the workflow ran and returned a completion.
