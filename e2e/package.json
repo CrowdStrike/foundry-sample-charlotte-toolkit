@@ -15,5 +15,8 @@
     "@crowdstrike/foundry-playwright": "0.5.6",
     "@types/node": "25.6.0",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
