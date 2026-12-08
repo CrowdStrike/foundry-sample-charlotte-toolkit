@@ -127,11 +127,12 @@ Charlotte provides comprehensive analysis in several sections:
 - **Context-Efficient Development**: Applied smart loading patterns for optimal performance
 - **Professional Standards**: Maintained CrowdStrike design token compliance throughout
 
-## Requirements
+## Prerequisites
 
-- Access to CrowdStrike Falcon platform
-- Incident investigation permissions
-- AI token quota available
+- **Subscriptions**: Falcon Foundry, Falcon Insight, Falcon Next-Gen SIEM, or Charlotte Agentic SOAR lets you [install Falcon Foundry apps](https://docs.crowdstrike.com/access?ft:originId=y3b1305d). The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month, and each analysis runs the app's workflow once.
+- **Charlotte AI**: Every analysis calls Charlotte AI and uses Charlotte AI credits, so your CID needs Charlotte AI and credits available.
+- **Scopes**: The app requests `workflow:read` and `workflow:write` to run its Charlotte Toolkit Chat Completion workflow and read the result, and also requests `incidents:read` and `incidents:write`.
+- **Roles**: App User, App Developer, or Falcon Administrator can install the app. The app defines no roles of its own, so anyone in your CID who can open a detection, a Falcon Next-Gen SIEM workbench, or a case can use it once it's installed.
 
 ---
 
