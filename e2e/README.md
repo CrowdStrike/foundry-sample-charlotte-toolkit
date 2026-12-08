@@ -10,11 +10,10 @@ End-to-end tests for Charlotte Toolkit extension and workflow rendering verifica
 - **xdr.detections.panel**: XDR Detections panel
 
 ### Workflow Testing
-- **Charlotte Toolkit Chat Completion**: Workflow structure verification (render-only)
+- **Charlotte Toolkit Chat Completion**: Submits a prompt from the extension in an NGSIEM case, which runs the workflow and polls for its result, then checks that Charlotte's answer is shown. This uses one Charlotte AI credit per run.
 
 ### Limitations
-- Charlotte AI functionality requires real detection context - tests focus on UI rendering only
-- Workflow execution requires Charlotte API credentials - tests verify workflow exists but don't execute
+- The CID needs a Charlotte AI subscription for the chat completion test to pass
 
 ## Setup
 
