@@ -17,4 +17,11 @@ test.describe('Charlotte Toolkit - E2E Tests', () => {
     await charlotteExtensionPage.navigateToNGSIEMCaseExtension();
     await charlotteExtensionPage.verifyCharlotteExtensionRenders();
   });
+
+  // Uses one Charlotte AI credit
+  test('should run the chat completion workflow and show the answer', async ({ charlotteExtensionPage }) => {
+    test.setTimeout(240000);
+    await charlotteExtensionPage.navigateToNGSIEMCaseExtension();
+    await charlotteExtensionPage.analyzeWithCharlotte('In one sentence, what should an analyst check first in this case?');
+  });
 });
